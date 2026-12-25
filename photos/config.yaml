@@ -35,7 +35,6 @@ params:
       landing: true
   homepage: "/work" # homepage link, mostly same with menu.main[0]
   blog: "/blog"
-  resume: "/resume"
   specialPages:
     - work
     - archive
